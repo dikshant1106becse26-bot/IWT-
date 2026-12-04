@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Practical 22: Application Form | Date: 2026-10-05 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+
+    <style>
+        body {
+            background-color: pink;
+        }
+
+        h1 {
+            color: red;
+            text-align: center;
+            font-size: 50px;
+        }
+        hr {
+            width: 55%;
+       color: blue;
+        }
+        table {
+            margin: 50px auto;
+            font-size: 20px;
+        }
+
+        td {
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Application Form</h1>
+
+    <hr>
+
+    <form>
+
+        <table>
+
+            <tr>
+                <td>First Name:</td>
+                <td>
+           <input type="text" placeholder="first name">
+             </td>
+            </tr>
+
+            <tr>
+             <td>Last Name:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td>
+                    <input type="password">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Comments:</td>
+                <td>
+                    <textarea rows="8" cols="25" placeholder="enter comments"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Language</td>
+                <td>
+                    <input type="checkbox" checked> Hindi
+                    &nbsp;&nbsp;
+                    <input type="checkbox"> English
+                    &nbsp;&nbsp;
+                    <input type="checkbox"> Punjabi
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    &nbsp;&nbsp;
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Select fruit:</td>
+                <td>
+                    <select>
+                        <option>----select----</option>
+                        <option>Apple</option>
+                        <option>Mango</option>
+                        <option>Banana</option>
+                        <option>Orange</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Select Resume</td>
+                <td>
+                    <input type="file">
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="REGISTER">
+                    &nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="reset" value="Reset">
+                    &nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="button" value="OK">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>

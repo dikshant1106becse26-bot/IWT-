@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Practical 42: Responsive Images with picture | Date: 2026-10-30 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Images with picture</title>
+</head>
+<body>
+    <p>Resize the browser window: a different picture is shown for small, medium and large screens.</p>
+    <picture>
+        <source srcset="images/bmwm4.jpg" media="(max-width: 600px)">
+        <source srcset="images/flower.jpg" media="(max-width: 1000px)">
+        <source srcset="images/smartwatch.jpg">
+        <img src="images/flower.jpg" alt="Flowers" width="400">
+    </picture>
+</body>
+</html>

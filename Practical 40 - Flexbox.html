@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Practical 40: Flexbox | Date: 2026-10-28 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        div.b {
+            border: 10px solid black;
+            background-color: rgb(65, 87, 80);
+            display: flex;
+            width: 360px;
+            height: 300px;
+            flex-flow: row-reverse wrap; /* shorthand for flex-direction + flex-wrap */
+            justify-content: flex-start;
+        }
+        div.a {
+            border: 5px solid hotpink;
+            background-color: aquamarine;
+            height: 100px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="b">
+        <div class="a">box 1</div>
+        <div class="a">box 2</div>
+        <div class="a">box 3</div>
+        <div class="a">box 4</div>
+        <div class="a">box 5</div>
+    </div>
+</body>
+</html>

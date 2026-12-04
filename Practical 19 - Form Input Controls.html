@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Practical 19: Form Input Controls | Date: 2026-10-05 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Controls</title>
+</head>
+<body>
+    <h2>1. Text inputs with validation</h2>
+    <form>
+        firstname:
+        <input type="text" required maxlength="10" minlength="3"><br>
+        lastname:
+        <input type="text" required maxlength="10" minlength="3"><br>
+        <input type="submit" value="submit">
+    </form>
+
+    <h2>2. Labels and password</h2>
+    <form action="" method="get">
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" name="box1"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="box2"><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="box3"><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>3. Textarea</h2>
+    <form>
+        <label for="description">Description:</label><br>
+        <textarea id="description" rows="5" cols="50" name="description" placeholder="Enter your description here..."></textarea><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>4. Checkbox</h2>
+    <form>
+        <p>Select your programming languages:</p>
+        <input type="checkbox" id="c" name="languages" value="c">
+        <label for="c">C</label><br>
+        <input type="checkbox" id="cpp" name="languages" value="cpp">
+        <label for="cpp">C++</label><br>
+        <input type="checkbox" id="python" name="languages" value="python">
+        <label for="python">Python</label><br>
+    </form>
+
+    <h2>5. Radio buttons, select and other input types</h2>
+    <form>
+        <p>Select your gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <label for="cars">Choose a car:</label>
+        <select name="cars" id="cars">
+            <option value="volvo">Volvo</option>
+            <option value="bmw">BMW</option>
+            <option value="mercedes">Mercedes</option>
+            <option value="audi">Audi</option>
+        </select>
+        <br><br>
+
+        <label for="birthday">Birthday:</label>
+        <input type="date" id="birthday" name="birthday"><br><br>
+        <label for="vol">Volume:</label>
+        <input type="range" id="vol" name="vol" min="0" max="100"><br><br>
+        <label for="favcolor">Favourite colour:</label>
+        <input type="color" id="favcolor" name="favcolor" value="#ff0000"><br><br>
+        <label for="myfile">Upload a file:</label>
+        <input type="file" id="myfile" name="myfile"><br><br>
+        <input type="hidden" id="myHidden" name="myHidden" value="hiddenValue">
+
+        <input type="button" value="mujhe yahan dabao niche">
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit"><br><br>
+        Image as a submit button:
+        <input type="image" src="images/flower.jpg" alt="Submit" width="48" height="48">
+    </form>
+</body>
+</html>

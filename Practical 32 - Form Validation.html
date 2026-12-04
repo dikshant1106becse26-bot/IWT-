@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Practical 32: Form Validation | Date: 2026-10-12 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Validated Registration Form</title>
+</head>
+<body>
+
+    <h1>Chitkara Registration Portal (With HTML5 Validation)</h1>
+
+    <form action="#" method="post">
+        <label>Full Name (Min 3 characters):</label><br>
+        <input type="text" name="fullname" value="Dikshant Tiwari" required minlength="3" maxlength="30"><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" value="dikshanttiwari2@gmail.com" required><br><br>
+
+        <label>Roll Number (10 Digits exact):</label><br>
+        <input type="text" name="rollno" value="2610991106" required pattern="[0-9]{10}"><br><br>
+
+        <label>Age (Between 17 and 30):</label><br>
+        <input type="number" name="age" value="18" required min="17" max="30"><br><br>
+
+        <input type="submit" value="Submit Form">
+    </form>
+
+</body>
+</html>

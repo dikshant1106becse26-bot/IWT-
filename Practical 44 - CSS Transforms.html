@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- Practical 44: CSS Transforms | Date: 2026-11-12 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        .parent {
+            width: 200px;
+            height: 100px;
+            border: 2px dashed gray;
+            margin: 40px;
+            perspective: 1000px;
+            display: inline-block;
+            vertical-align: top;
+        }
+        .child {
+            width: 200px;
+            height: 100px;
+            background-color: yellow;
+            border: 2px solid green;
+            box-sizing: border-box;
+            text-align: center;
+            line-height: 96px;
+        }
+        .translate { transform: translateX(50px); }
+        .rotate    { transform: rotate(30deg); }
+        .scale     { transform: scaleX(1.5); }
+        .skew      { transform: skew(20deg, 10deg); }
+        .rotatex   { transform: rotateX(60deg); }
+        .rotate3d  { transform: rotate3d(2, 3, 1, 45deg); }
+    </style>
+</head>
+<body>
+    <h1>CSS Transforms</h1>
+    <p>The dashed outline shows where each box would be without the transform.</p>
+    <div class="parent"><div class="child translate">translateX(50px)</div></div>
+    <div class="parent"><div class="child rotate">rotate(30deg)</div></div>
+    <div class="parent"><div class="child scale">scaleX(1.5)</div></div>
+    <div class="parent"><div class="child skew">skew(20deg, 10deg)</div></div>
+    <div class="parent"><div class="child rotatex">rotateX(60deg)</div></div>
+    <div class="parent"><div class="child rotate3d">rotate3d(2, 3, 1, 45deg)</div></div>
+</body>
+</html>

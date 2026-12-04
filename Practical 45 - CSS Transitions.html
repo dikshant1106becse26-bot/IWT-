@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- Practical 45: CSS Transitions | Date: 2026-11-16 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div Box</title>
+    <style>
+        .child {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border: 2px solid black;
+            /* shorthand for transition-property, duration, timing-function and delay */
+            transition: all 2s ease-in-out 1s;
+        }
+        .child:hover {
+            width: 500px;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+    <p>Hover over the box: after 1 second it grows wider over 2 seconds.</p>
+    <div class="child">box 1</div>
+</body>
+</html>

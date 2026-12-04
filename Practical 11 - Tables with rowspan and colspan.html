@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- Practical 11: Tables with rowspan and colspan | Date: 2026-09-07 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables with rowspan and colspan</title>
+    <style>
+        table {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. rowspan and colspan -->
+    <table border="2" width="500" bgcolor="white">
+        <caption>Class timetable (rowspan/colspan)</caption>
+        <tr bgcolor="lightgreen">
+            <th>Day</th>
+            <th>9-10am</th>
+            <th>10-11am</th>
+            <th>11-12pm</th>
+        </tr>
+        <tr>
+            <td><b>Monday</b></td>
+            <td rowspan="2">Mathematics</td>
+            <td>Physics</td>
+            <td>Chemistry</td>
+        </tr>
+        <tr>
+            <td><b>Tuesday</b></td>
+            <td>Biology</td>
+            <td>English</td>
+        </tr>
+        <tr>
+            <td><b>Wednesday</b></td>
+            <td colspan="3">Sports Day (full session)</td>
+        </tr>
+    </table>
+
+    <!-- 2. menu table using rowspan -->
+    <table border="2" width="500" bgcolor="white">
+        <caption>Class menu (rowspan/colspan)</caption>
+        <tr bgcolor="lightgreen">
+            <th>Course</th>
+            <th>Veg</th>
+            <th>Soup</th>
+        </tr>
+        <tr>
+            <th>Starters</th>
+            <td rowspan="2">Spring Rolls</td>
+            <td rowspan="2">Tomato Soup</td>
+        </tr>
+        <tr>
+            <th>Snacks</th>
+        </tr>
+        <tr>
+            <th>Main Course</th>
+            <td colspan="2">Paneer Butter Masala with Naan</td>
+        </tr>
+    </table>
+
+    <!-- 3. thead and tbody -->
+    <table border="1">
+        <caption>Lab venues</caption>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Venue</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>TG</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>PG</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>CG</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 4. simple table -->
+    <table border="1">
+        <caption>Employee salary</caption>
+        <tr>
+            <th>Name</th>
+            <th>Salary</th>
+        </tr>
+        <tr>
+            <td>Ramesh Raman</td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td>Shabbir Hussein</td>
+            <td>7000</td>
+        </tr>
+    </table>
+</body>
+</html>

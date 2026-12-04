@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- Practical 34: Fonts, Backgrounds and Borders | Date: 2026-10-14 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonts, Backgrounds and Borders</title>
+    <style>
+        /* fonts */
+        p {
+            font-family: Arial, sans-serif;
+            font-size: 1.2em;
+            word-spacing: 4px;
+        }
+        .serif {
+            font-family: "Times New Roman", Times, serif;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        /* backgrounds and borders */
+        div {
+            height: 300px;
+            width: 300px;
+            background-color: red;
+            background-image: radial-gradient(yellow, red);
+            border: 10px solid green;
+            border-radius: 20px;
+            color: white;
+            font-size: 24px;
+            text-align: center;
+            line-height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <p>This is a simple paragraph with some basic styling.</p>
+    <p class="serif">This paragraph uses a different font family using a class.</p>
+    <div>box</div>
+</body>
+</html>

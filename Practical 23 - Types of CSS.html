@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Practical 23: Types of CSS | Date: 2026-10-05 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of CSS</title>
+
+    <!-- 3. External CSS: styles kept in a separate .css file -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 2. Internal CSS: styles written inside a <style> tag -->
+    <style>
+        p { color: blueviolet; background-color: lightblue; }
+        div { color: blue; background-color: lightgreen; }
+        #p1 { color: rgb(66, 66, 128); background-color: lightgreen; }
+        .p2 { color: white; background-color: rgb(66, 66, 128); }
+    </style>
+</head>
+<body>
+    <!-- 1. Inline CSS: style attribute on the element -->
+    <h1 style="color: cadetblue;">this is heading 1 (inline CSS)</h1>
+    <p style="color: coral;">this is a paragraph with inline CSS</p>
+
+    <p>this paragraph uses the internal CSS element selector</p>
+    <p id="p1">this paragraph uses the internal CSS id selector (#p1)</p>
+    <p class="p2">this paragraph uses the internal CSS class selector (.p2)</p>
+    <div>this div uses the internal CSS element selector</div>
+
+    <h2 class="external">this heading is styled from the external style.css file</h2>
+</body>
+</html>

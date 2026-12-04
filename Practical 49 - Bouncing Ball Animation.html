@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Practical 49: Bouncing Ball Animation | Date: 2026-11-18 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Ball Animation</title>
+    <style>
+        .child{
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border: 2px solid black;
+            position: absolute;
+            animation: animation1 4s ease-in-out infinite;
+            border-radius: 50%;
+        
+        }
+
+        @keyframes animation1 {
+            0% {
+                top: 0%;
+                left: 0%;
+            }
+            20% {
+                top: 75%;
+                left: 25%;
+            }
+            40% {
+                top: 0%;
+                left: 50%;
+            }
+            60% {
+                top: 75%;
+                left: 75%;
+            }
+            80% {
+                top: 0%;
+                left: 90%;
+            }
+            100% {
+                top: 50%;
+                left: 50%;
+            }
+        }
+            </style>
+</head>
+<body>
+    <div class="child"> a </div>
+</body>
+</html>

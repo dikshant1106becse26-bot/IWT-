@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Practical 25: Link Pseudo-classes and Child Selector | Date: 2026-10-12 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Pseudo-classes and Child Selector</title>
+    <style>
+        /* link pseudo-classes must be in this order: link, visited, hover, focus, active */
+        a:link { color: blue; }
+        a:visited { color: purple; }
+        a:hover { color: orange; }
+        a:focus { outline: dashed; background-color: lightblue; }
+        a:active { color: red; }
+
+        button:hover { background-color: yellow; }
+
+        /* child selector: only p elements that are direct children of .container */
+        .container > p {
+            font-size: 24px;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <a href="https://www.google.com" target="_blank">google</a>
+    <br><br>
+    <button>click me</button>
+    <br>
+    <div class="container">
+        <p>paragraph 1 (direct child: red)</p>
+        <p>paragraph 2 (direct child: red)</p>
+        <section>
+            <p>paragraph 3 (not a direct child: not red)</p>
+        </section>
+    </div>
+</body>
+</html>

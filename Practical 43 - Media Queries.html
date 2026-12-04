@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- Practical 43: Media Queries | Date: 2026-10-30 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            padding: 20px;
+            font-size: 24px;
+            border: 3px solid black;
+        }
+        .box::after {
+            content: "Large screen (above 1000px)";
+        }
+
+        /* medium screens */
+        @media only screen and (max-width: 1000px) {
+            body { background-color: orange; }
+            .box::after { content: "Medium screen (601px - 1000px)"; }
+        }
+
+        /* small screens */
+        @media only screen and (max-width: 600px) {
+            body { background-color: green; }
+            .box { font-size: 18px; }
+            .box::after { content: "Small screen (600px or less)"; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Media Queries</h1>
+    <p>Resize the browser window to see the background colour and text change.</p>
+    <div class="box"></div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- Practical 31: Student Registration Form | Date: 2026-10-12 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Registration Portal</title>
+</head>
+<body>
+
+    <h1>Chitkara University Student Registration Form</h1>
+
+    <form action="#" method="post">
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" value="Dikshant Tiwari"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male" checked> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+
+        <label>Select Hobbies:</label><br>
+        <input type="checkbox" name="hobby" value="sports" checked> Sports / Table Tennis
+        <input type="checkbox" name="hobby" value="gym" checked> Gym
+        <input type="checkbox" name="hobby" value="beatboxing" checked> Beatboxing
+        <input type="checkbox" name="hobby" value="content" checked> Content Creation<br><br>
+
+        <label>Select Course Branch:</label><br>
+        <select name="branch">
+            <option value="cse_core" selected>B.Tech CSE Core</option>
+            <option value="ece">Electronics Engineering</option>
+            <option value="mech">Mechanical Engineering</option>
+        </select><br><br>
+
+        <label>Address / Campus Location:</label><br>
+        <textarea name="address" rows="4" cols="35">Chitkara University, Rajpura, Patiala, Punjab</textarea><br><br>
+
+        <input type="submit" value="Register Student">
+        <input type="reset" value="Clear Form">
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+Practical | Original file | Created | Changes
+
+Practical 01 - First Webpage.html | IWT 26.8.26.html | 2026-08-26 | fixed / completed
+Practical 02 - Headings and Paragraphs.html | 26.8.26.2nd file.html | 2026-08-26 | fixed / completed
+Practical 03 - Personal Information Page.html | Personal information in IWT CLASS.html | 2026-08-26 | fixed / completed
+Practical 04 - Text Formatting and HTML Entities.html | web page cwith comments.html | 2026-08-27 | fixed / completed
+Practical 05 - Semantic Layout Tags.html | 31st august.html | 2026-08-31 | fixed / completed
+Practical 06 - Navigation and Internal Links.html | 2 septermber 09 2026.html | 2026-09-02 | fixed / completed
+Practical 07 - University Page with External Links.html | new file 2nd sept.html | 2026-09-02 | fixed / completed
+Practical 08 - Adding Images.html | 3rd september lab flower.html | 2026-09-03 | fixed / completed
+Practical 09 - Image as a Link.html | 7 september.html | 2026-09-07 | fixed / completed
+Practical 10 - Student Profile Page.html | 7 september ques 1.html | 2026-09-07 | tidied (doctype, meta, title)
+Practical 11 - Tables with rowspan and colspan.html | 7 sep lab.html | 2026-09-07 | fixed / completed
+Practical 12 - Class Timetable with Table Attributes.html | class timetable.html | 2026-09-07 | fixed / completed
+Practical 13 - Student Marks and Seating Tables.html | 9 september timetable 1.html | 2026-09-09 | fixed / completed
+Practical 14 - Chitkara University Webpage.html | chitkara university webpage.html | 2026-09-09 | tidied (doctype, meta, title)
+Practical 15 - Online Course Page.html | online course.html | 2026-09-09 | tidied (doctype, meta, title)
+Practical 16 - University Event Page.html | university event page.html | 2026-09-10 | small fixes
+Practical 17 - Semantic University Information Page.html | semantic university information page.html | 2026-09-10 | small fixes
+Practical 18 - Iframe, Marquee and Embed.html | 5th october.html | 2026-10-05 | fixed / completed
+Practical 19 - Form Input Controls.html | 5th october 2nd.html | 2026-10-05 | fixed / completed
+Practical 20 - Registration Form with Fieldset.html | final form.html | 2026-10-05 | fixed / completed
+Practical 21 - Favicon.html | class 2 5october.html | 2026-10-05 | fixed / completed
+Practical 22 - Application Form.html | application form.html | 2026-10-05 | small fixes
+Practical 23 - Types of CSS.html | new.html | 2026-10-05 | fixed / completed
+Practical 24 - General Sibling Selector.html | 8 october.html | 2026-10-08 | tidied (doctype, meta, title)
+Practical 25 - Link Pseudo-classes and Child Selector.html | 12 oct container.html | 2026-10-12 | fixed / completed
+Practical 26 - Descendant Selector.html | 12 oct part 2.html | 2026-10-12 | tidied (doctype, meta, title)
+Practical 27 - Personal Profile Webpage.html | personam profile webpage.html | 2026-10-12 | tidied (doctype, meta, title)
+Practical 28 - Department Webpage.html | department webpage.html | 2026-10-12 | tidied (doctype, meta, title)
+Practical 29 - Lists and Tables.html | code.html | 2026-10-12 | tidied (doctype, meta, title)
+Practical 30 - Audio, Video and Images.html | code2.html | 2026-10-12 | fixed / completed
+Practical 31 - Student Registration Form.html | code3.html | 2026-10-12 | tidied (doctype, meta, title)
+Practical 32 - Form Validation.html | code4.html | 2026-10-12 | tidied (doctype, meta, title)
+Practical 33 - Meta Tags.html | code5.html | 2026-10-12 | small fixes
+Practical 34 - Fonts, Backgrounds and Borders.html | 14-10-26.html | 2026-10-14 | fixed / completed
+Practical 35 - Box Model.html | box.html | 2026-10-26 | fixed / completed
+Practical 36 - Product Card.html | experiment13.html | 2026-10-26 | tidied (doctype, meta, title)
+Practical 37 - CSS Positioning.html | NESTEDbox.html | 2026-10-26 | fixed / completed
+Practical 38 - Sticky Position.html | 26 oct.html | 2026-10-26 | fixed / completed
+Practical 39 - Nested Boxes.html | nayi file.html | 2026-10-26 | tidied (doctype, meta, title)
+Practical 40 - Flexbox.html | 28oct.html | 2026-10-28 | fixed / completed
+Practical 41 - Flexbox Layout.html | 30octpart2.html | 2026-10-30 | tidied (doctype, meta, title)
+Practical 42 - Responsive Images with picture.html | 30 oct part3.html | 2026-10-30 | fixed / completed
+Practical 43 - Media Queries.html | 30octpart4.html | 2026-10-30 | fixed / completed
+Practical 44 - CSS Transforms.html | 12 november.html | 2026-11-12 | fixed / completed
+Practical 45 - CSS Transitions.html | 16november.html | 2026-11-16 | fixed / completed
+Practical 46 - Keyframe Animation.html | 16 novermber part2.html | 2026-11-16 | tidied (doctype, meta, title)
+Practical 47 - Flower Animation.html | 14 november class 2.html | 2026-11-18 | tidied (doctype, meta, title)
+Practical 48 - Heartbeat Animation.html | 14 november class 2 part 2.html | 2026-11-18 | tidied (doctype, meta, title)
+Practical 49 - Bouncing Ball Animation.html | 18november.html | 2026-11-18 | tidied (doctype, meta, title)
+Practical 50 - Bootstrap Containers and Grid.html | bootstrap 19nov.html | 2026-11-19 | fixed / completed
+Practical 51 - Bootstrap Images.html | bootstrap 25 november.html | 2026-11-25 | fixed / completed
+Practical 52 - Bootstrap Student Profile.html | 25 november bootstrap question.html | 2026-11-25 | small fixes
+Practical 53 - Bootstrap Forms, Flex and Cards.html | 30 november.html | 2026-11-30 | fixed / completed
+Practical 54 - Bootstrap Contact Form.html | assignment bootstrap question 2.html | 2026-11-30 | fixed / completed
+
+Left out:
+
+experiment 13.html | older copy of experiment13.html (Practical 36 - Product Card)
+30oct.html | unfinished first draft of 30octpart2.html (Practical 41 - Flexbox Layout)
+NESTED BOX. | empty file
+fcs.c | C program, not an IWT practical
+FoCS_26CSE0107_CAT1_Notes-2.pdf | FoCS notes, not an IWT practical
+LECT1-4.pptx | lecture slides, not an IWT practical
+m4-competition-exterior-rear-view.webp | image not used by any page

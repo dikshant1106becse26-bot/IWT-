@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Practical 46: Keyframe Animation | Date: 2026-11-16 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div Box</title>
+    <style>
+        .child{
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border: 2px solid black;
+            position: relative;
+            animation: animation1 4s ease-in-out infinite;
+            border-radius: 50%;
+            
+        }
+
+        @keyframes animation1 {
+            0% {
+                transform: translate(0, 0);
+                background-color: lightblue;
+            }
+            25% {
+                transform: translate(400px, 0px);
+                background-color: lightblue;
+            }
+            50% {
+                transform: translate(400px, 250px);
+                background-color: lightblue;
+            }
+            75% {
+                transform: translate(0, 250px);
+                background-color: lightblue;
+            }
+            100% {
+                transform: translate(0, 0);
+                background-color: lightblue;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="child"> a </div>
+
+</body>
+</html>

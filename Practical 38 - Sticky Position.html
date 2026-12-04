@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- Practical 38: Sticky Position | Date: 2026-10-26 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Position</title>
+    <style>
+        div.sticky {
+            position: sticky;
+            top: 0;
+            padding: 5px;
+            background-color: #cae8ca;
+            border: 2px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <h2>using position: sticky;</h2>
+    <p>try to scroll this page to understand how sticky works</p>
+
+    <div class="sticky">I have position sticky!</div>
+
+    <div style="padding-bottom: 2000px;">
+        <p>Here, when the sticky element reaches the top of the page (top: 0), it sticks to that position.</p>
+        <p>Scroll back up and it returns to its normal place.</p>
+    </div>
+</body>
+</html>

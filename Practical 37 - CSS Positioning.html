@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Practical 37: CSS Positioning | Date: 2026-10-26 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+    <style>
+        body {
+            height: 1200px; /* long page so you can scroll and see fixed stay in place */
+        }
+        div {
+            height: 100px;
+            width: 300px;
+            border: 2px solid green;
+            padding: 5px;
+        }
+        .static {
+            background-color: lightgray;
+            position: static;
+        }
+        .relative {
+            background-color: red;
+            position: relative;
+            left: 120px;
+        }
+        .parent {
+            background-color: lightyellow;
+            position: relative;
+            height: 200px;
+            width: 400px;
+            margin-top: 20px;
+        }
+        .absolute {
+            background-color: lightblue;
+            position: absolute;
+            top: 50px;
+            right: 10px;
+            width: 200px;
+        }
+        .fixed {
+            background-color: aliceblue;
+            border: 5px solid green;
+            position: fixed;
+            left: 0px;
+            bottom: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="static">position: static (normal flow)</div>
+    <div class="relative">position: relative; left: 120px</div>
+    <div class="parent">
+        parent (position: relative)
+        <div class="absolute">position: absolute inside the parent</div>
+    </div>
+    <div class="fixed">position: fixed (stays at the bottom-left while scrolling)</div>
+</body>
+</html>

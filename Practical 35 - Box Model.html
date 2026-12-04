@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Practical 35: Box Model | Date: 2026-10-26 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        /* box1: border-box, so padding and border are included in the 200px */
+        #id1 {
+            height: 200px;
+            width: 200px;
+            background-color: red;
+            border: 5px solid green;
+            padding: 20px 50px 100px;
+            box-sizing: border-box;
+            min-height: 100px;
+            max-height: 500px;
+            overflow: scroll;
+        }
+
+        /* box2: content-box, so padding and border are added on top of the 200px */
+        #id2 {
+            height: 200px;
+            width: 200px;
+            background-color: purple;
+            color: white;
+            border: 5px solid black;
+            padding: 20px 50px 100px;
+            margin-top: 40px;
+            box-sizing: content-box;
+            max-width: 400px;
+            min-width: 100px;
+            border-radius: 40px;
+        }
+
+        img {
+            margin: 40px;
+            padding: 10px;
+            border: 3px dashed blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="id1">
+        box1 - this box has more text than fits inside it, so overflow: scroll adds scroll bars.
+        The CSS box model has four parts: content, padding, border and margin.
+        Padding is the space between the content and the border.
+        Border is the line around the padding.
+        Margin is the space outside the border that separates this box from other boxes.
+        With box-sizing: border-box the width and height include the padding and the border.
+    </div>
+    <div id="id2">box2</div>
+    <img src="images/flower.jpg" alt="flower with margin, padding and border" width="200">
+</body>
+</html>
