@@ -1,0 +1,38 @@
+/* External CSS for practical file 11 (CSS Demonstration).
+   The internal <style> in the page overrides h1, .description and #special,
+   which shows how the cascade works. */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    margin: 40px;
+    color: #222;
+}
+
+h1 {
+    color: gray;            /* overridden by the internal CSS (darkblue) */
+}
+
+h2 {
+    color: #1f4e79;
+    border-bottom: 2px solid #1f4e79;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.text {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    text-align: justify;
+}
+
+ul li {
+    font-size: 16px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
